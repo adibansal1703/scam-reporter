@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Job Offer Checker</title>
+<meta name="description" content="Free, private checker for job scam warning signs. Nothing you paste is uploaded.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1>Check a job offer before you reply</h1>
+<p>Paste the WhatsApp message, email or job post. You'll see any common scam warning signs and how to verify the offer.</p>
+<p class="mute">Your text is checked on this device. It is not uploaded or saved. <a href="privacy.html">Privacy notice</a></p>
+<label for="message">Job message</label>
+<textarea id="message" maxlength="20000" placeholder="Paste the full message, including email addresses and links"></textarea>
+<div class="row"><button class="main" id="check">Check message</button><button id="clear">Clear</button></div>
+<div class="row"><span class="mute">Try an example:</span><button data-sample="scam">Fee request</button><button data-sample="mixed">Unclear offer</button><button data-sample="normal">Ordinary invite</button></div>
+<section id="result" tabindex="-1"></section>
+<details><summary>How the risk level is worked out</summary>
+<p>Each warning sign has a likelihood and an impact from 1 to 5, multiplied to give its score. These are starting estimates, not measured statistics.</p>
+<ul><li><b>High:</b> any sign scoring 20 or more, or a total of 30 or more.</li><li><b>Medium:</b> a total of 8 or more.</li><li><b>Low:</b> one minor sign, or none found.</li></ul>
+<p>The checker can miss scams and can flag genuine offers. It does not decide whether a company is real.</p></details>
+<footer class="mute">This is guidance, not proof that an offer is genuine or fake. Not affiliated with any company named here.</footer>
+</main>
+<script src="rules.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
