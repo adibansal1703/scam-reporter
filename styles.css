@@ -11,7 +11,7 @@ label{font-weight:600;display:block;margin:24px 0 8px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 button{font:inherit;cursor:pointer;border-radius:8px;padding:9px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 button.main{background:var(--brand);border-color:var(--brand);color:var(--on);font-weight:600;padding:11px 22px}
-button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 #result{margin-top:32px;outline:none}
 .verdict{background:var(--card);border:2px solid var(--c);border-radius:10px;padding:20px}
 .verdict h2{margin:0 0 6px;font-size:26px;color:var(--c)}.verdict p{margin:0}
@@ -20,6 +20,5 @@ button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px so
 .flag h3{margin:0 0 4px;font-size:17px}.flag p{margin:0 0 6px}
 q{color:var(--mute);overflow-wrap:anywhere}
 li{margin-bottom:8px}
-details{border-top:1px solid var(--line);padding-top:16px;margin-top:32px}summary{cursor:pointer;font-weight:600}
 a{color:var(--brand)}
 footer{border-top:1px solid var(--line);margin-top:32px;padding-top:16px}
