@@ -4,6 +4,10 @@ A free, private tool that helps freshers spot warning signs in job messages befo
 
 Paste a WhatsApp message, email or job post. The checker shows a risk level, the exact words that raised concern, and how to verify the offer.
 
+**[Try it live](https://adibansal1703.github.io/scam-reporter/#sample=scam)** (opens with an example scam message)
+
+![An example job message marked High risk. Below it, the first of 6 warning signs says it asks you to pay, and quotes the sentence.](docs/screenshot.png)
+
 ## Why it's different
 
 - **Private:** messages are checked in the browser and never uploaded or saved.
@@ -13,7 +17,7 @@ Paste a WhatsApp message, email or job post. The checker shows a risk level, the
 
 ## Run it
 
-Download the project and open `index.html`. There is nothing to install.
+Use the [live site](https://adibansal1703.github.io/scam-reporter/), or download the project and open `index.html`. There is nothing to install.
 
 To run the tests, use Node.js 22 or later:
 
